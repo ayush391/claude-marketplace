@@ -1,0 +1,13 @@
+{
+  "name": "ayush-claude-marketplace",
+  "owner": {
+    "name": "ayush391"
+  },
+  "plugins": [
+    {
+      "name": "security-tools",
+      "source": "./plugins/security-tools",
+      "description": "Comprehensive whole-project security assessment tooling for Claude Code."
+    }
+  ]
+}

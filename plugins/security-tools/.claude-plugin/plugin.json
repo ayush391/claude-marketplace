@@ -1,0 +1,15 @@
+{
+  "name": "security-tools",
+  "version": "1.0.0",
+  "description": "End-to-end whole-project security/vulnerability assessment skill that maps trust boundaries, audits every OWASP-style domain plus project-specific access control, verifies findings, and emits a client-ready evidence report.",
+  "author": {
+    "name": "ayush391"
+  },
+  "keywords": [
+    "security",
+    "pentest",
+    "vulnerability",
+    "audit",
+    "owasp"
+  ]
+}
